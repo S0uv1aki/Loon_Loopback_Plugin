@@ -1,0 +1,10 @@
+#!name = IP本地回环
+#!desc = 10.7.0.1 IP loopback for SideStore. Requires Build 1014.
+#!icon= https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/3f/ae/0b3fae5d-bf93-2a3b-50c8-5a2721427c97/Placeholder.mill/400x400Icon.ApSiOS01-75.webp
+#!homepage = https://loon0x00.github.io/docs/Plugin/#ip-rewrite
+#!system = iOS,iPadOS
+[General]
+include-tun = 10.7.0.1/32
+ipv6-vif = off
+[IP Rewrite]
+10.7.0.1 = reflect
